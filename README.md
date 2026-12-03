@@ -1,77 +1,36 @@
-🏨 Hotel Bookings Analytics Capstone
-An end-to-end data analytics project analyzing 119,390 hotel booking records (2015–2017) to uncover revenue drivers, operational bottlenecks, and the root causes of a 37% cancellation rate — delivered through Python, SQL, and an interactive Power BI dashboard.
+# Hotel Bookings Analytics Capstone
 
-https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white
-https://img.shields.io/badge/SQL-4479A1?style=flat&logo=mysql&logoColor=white
-https://img.shields.io/badge/Power%20BI-F2C811?style=flat&logo=powerbi&logoColor=black
-https://img.shields.io/badge/Excel-217346?style=flat&logo=microsoftexcel&logoColor=white
-https://img.shields.io/badge/Status-Completed-brightgreen
+## Project Overview
+End-to-end data analytics capstone analyzing **119,390 hotel booking records (2015–2017)** using Python, SQL, and Power BI to uncover revenue drivers, operational bottlenecks, and root causes behind high booking cancellations. Includes a 3-page interactive Power BI dashboard, a detailed analytical report, and a presentation deck.
 
-📌 Project Overview
-This capstone transforms raw hotel booking data into actionable business intelligence. The final deliverables include:
+## Tech Stack
+- **Data Cleaning & Analysis:** Python (Pandas, NumPy), SQL, Microsoft Excel
+- **Business Intelligence:** Power BI (DAX, Data Modeling, Slicers)
+- **Documentation & Presentation:** Microsoft PowerPoint, Microsoft Word
 
-📊 A 3-page interactive Power BI dashboard
+## Key Metrics (Dashboard Snapshot)
+- **Total Bookings:** ~119K (235K guests; 3.43 avg. nights stay; 104-day avg. lead time)
+- **Total Revenue:** 42.72M (reported dashboard units)
+- **Cancellation Rate:** 37.04% (~44K of 119K bookings)
+- **Average Daily Rate (ADR):** 101.83 (~105 City Hotel vs. ~95 Resort Hotel)
+- **Repeat Guest Rate:** 3.19%
 
-📄 A detailed written report documenting the full analysis
+## Dashboard Structure (3 Pages)
+1. **Executive Overview** — Headline KPIs, monthly booking/revenue trends, and City vs. Resort hotel comparison.
+2. **Customer & Booking Analysis** — Market segments, distribution channels (Online TA vs. Direct), lead time, and guest/stay mix.
+3. **Operations & Performance** — Room type allocation, deposit types, booking changes, special requests, and geographic spread.
 
-🎞️ A 20-slide presentation summarizing insights and recommendations
+## Key Insights & Recommendations
+1. **Curb Cancellations:** Tighten deposit rules and send pre-arrival reminders on long-lead bookings—46% of bookings occur >90 days out and 87.65% carry no deposit.
+2. **Shift Share to Direct:** Grow Direct bookings (currently ~11%) vs. Online TA (~47%) through member rates and direct-booking perks to protect margins.
+3. **Optimize Peak Pricing:** July and August generate ~34% of revenue from ~23% of bookings; test higher peak ADRs and minimum-stay rules.
+4. **Lift Low-Season Demand:** Target January, November, and December (~6K–7K bookings/month) with group, corporate, and seasonal packages.
+5. **Increase Repeat Stays:** Introduce return-guest incentives to lift the 3.19% repeat rate and reduce acquisition costs.
 
-Objective: Identify revenue drivers, operational bottlenecks, and the root causes behind the high cancellation rate.
+## Limitations & Next Steps
+- Figures reflect dashboard-level aggregations/rounding; cross-tabulating **Cancellation Rate** against **Deposit Type**, **Channel**, and **Lead Time** is the primary follow-up analysis.
 
-🛠️ Tech Stack
-Category	Tools
-Data Cleaning & Analysis	Python (Pandas, NumPy), SQL, Microsoft Excel
-Data Visualization	Power BI (DAX, Data Modeling)
-Reporting & Presentation	Microsoft PowerPoint, Microsoft Word
-📈 Key Metrics
-Metric	Value
-Total Bookings	119K
-Total Revenue	42.72M
-Cancellation Rate	37.04%
-Average Daily Rate (ADR)	101.83
-Repeat Guest Rate	3.19%
-📊 Dashboard Structure (3 Pages)
-Page	Focus
-1. Executive Overview	High-level KPIs, monthly revenue/booking trends, hotel-type comparison
-2. Customer & Booking	Market segments, distribution channels (Direct vs. Online TA), lead time, guest mix
-3. Operations & Performance	Room assignments, deposit types, special requests, geographic data
-💡 Top Business Insights & Recommendations
-1. ✂️ Cut Cancellations
-Implement tighter deposit rules and automated reminders for long-lead-time bookings. 46% of guests book >90 days in advance, and 87.65% of bookings carry no deposit.
-
-2. 🎯 Grow Direct Bookings
-Reduce reliance on Online Travel Agents (47% of bookings) by offering member rates and perks to shift share to the Direct channel (currently only 11%).
-
-3. ☀️ Price the Peak
-July and August account for 23% of bookings but generate 34% of revenue — apply higher rates and minimum-stay requirements during these months.
-
-4. ❄️ Fill the Low Season
-Create targeted packages and group deals for January, November, and December, which suffer from low occupancy.
-
-5. 💎 Build Loyalty
-Launch return-guest offers to improve the low repeat guest rate (3.19%) and reduce the cost of acquiring new customers.
-
-📁 Repository Structure
-text
-hotel-bookings-analytics/
-│
-├── Presentations & Reports/
-│   ├── Hotel_Booking_Analytics.pptx     # Final presentation
-│   └── Hotel_Booking_Report.docx        # Detailed written report
-│
-├── dashboard_screenshots/               # Images of the 3-page Power BI dashboard
-│
-└── dataset/                             # Raw CSV data files used in the analysis
-⚠️ Note: The interactive .pbix Power BI file is stored locally due to GitHub's size limitations and is available for live demonstration.
-
-🚀 Getting Started
-Clone the repository:
-
-bash
-git clone https://github.com/<your-username>/hotel-bookings-analytics.git
-Explore the dataset/ folder to view the raw data.
-
-Open the presentation or report in Presentations & Reports/ for the full analysis.
-
-View dashboard_screenshots/ for a quick visual overview of the dashboard.
-
+## Repository Contents
+- `Hotel_Booking_Analytics.pptx` & analytical report — Presentation deck and detailed findings report.
+- `dashboard_screenshots/` — Visual walkthrough of all three Power BI report pages.
+- `dataset/` — Source booking data used for analysis. *(The `.pbix` file is kept locally due to file size and can be demonstrated live.)*
